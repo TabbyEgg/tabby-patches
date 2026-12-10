@@ -1,35 +1,6 @@
 {
-    "created_at":  "2026-12-10T10:47:48",
-    "description":  {
-                        "value":  "Tabby Patches for Burger King Hungary 6.0.784 (ARM64) and MySPAR Hungary 7.15.0.\n\nThis build adds a confirmation with the number of MySPAR coupons activated, starts activation sooner, and fixes the white Home toolbar after scrolling. Morphe rebuilt MySPAR with the patches enabled. The updated confirmation and scrolling colors await a phone check.\n",
-                        "PSPath":  "C:\\Users\\benik\\Downloads\\Tabby-Patches-GitHub-Windows-1.1.5\\tabby-patches\\release\\RELEASE-NOTES.md",
-                        "PSParentPath":  "C:\\Users\\benik\\Downloads\\Tabby-Patches-GitHub-Windows-1.1.5\\tabby-patches\\release",
-                        "PSChildName":  "RELEASE-NOTES.md",
-                        "PSDrive":  {
-                                        "CurrentLocation":  "Users\\benik\\Downloads\\Tabby-Patches-GitHub-Windows-1.1.5\\tabby-patches",
-                                        "Name":  "C",
-                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
-                                        "Root":  "C:\\",
-                                        "Description":  "512GB Intel",
-                                        "MaximumSize":  null,
-                                        "Credential":  "System.Management.Automation.PSCredential",
-                                        "DisplayRoot":  null
-                                    },
-                        "PSProvider":  {
-                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
-                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
-                                           "Name":  "FileSystem",
-                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
-                                           "ModuleName":  "Microsoft.PowerShell.Core",
-                                           "Module":  null,
-                                           "Description":  "",
-                                           "Capabilities":  52,
-                                           "Home":  "C:\\Users\\benik",
-                                           "Drives":  "C D"
-                                       },
-                        "ReadCount":  1
-                    },
-    "signature_download_url":  "",
-    "download_url":  "https://github.com/TabbyEgg/tabby-patches/releases/download/v1.1.5/Tabby-Patches-1.1.5.mpp",
-    "version":  "1.1.5"
+  "version": "1.1.5",
+  "created_at": "2026-12-10T10:47:48",
+  "description": "Tabby Patches for Burger King Hungary and MySPAR Hungary.",
+  "download_url": "https://github.com/TabbyEgg/tabby-patches/releases/download/v1.1.5/Tabby-Patches-1.1.5.mpp"
 }
