@@ -23,7 +23,7 @@ Tabby Patches is an independent patch bundle for [Morphe Manager](https://github
 
 ## Supported apps
 
-Compatibility for **v1.1.5**:
+Compatibility for **v1.1.6**:
 
 | Application | Package name | Supported version | Patches |
 | --- | --- | --- | ---: |
@@ -73,11 +73,11 @@ Download the `.mpp` file from [GitHub Releases](https://github.com/TabbyEgg/tabb
 | Coupon sorting | Sorts coupons by nearest expiration within each group, or retains the original app order. |
 | Disable carousel autoplay | Stops automatic carousel movement while retaining manual navigation. |
 | Plain startup screen | Replaces promotional startup artwork with a solid background in both themes. |
-| Reduce analytics and diagnostics | Disables selected analytics, performance reporting, crash reporting and advertising ID collection. |
+| Reduce analytics and diagnostics | Disables mParticle analytics and batch uploads, Firebase Sessions and selected Firebase and Meta diagnostics, and Google Advertising ID retrieval. |
 | Shorten screen animations | Reduces Flutter animation-controller durations by half. |
 | Whole-number crown badge | Hides fractional crown digits without rounding up. |
 
-All nine Burger King patches are enabled by default in v1.1.5. The native patches target ARM64.
+All nine Burger King patches are enabled by default in v1.1.6. The native patches target ARM64.
 
 <details>
 <summary><b>Configurable Burger King patch options</b></summary>
@@ -127,10 +127,11 @@ Remove account details, coupon codes, authentication tokens and other private in
 | --- | --- |
 | `patches-bundle.json` | Remote bundle metadata and download location |
 | `patches-list.json` | Patch catalogue for Morphe community discovery |
+| `source/bkhu/privacy/` | Burger King telemetry patch implementation |
 | `source/myspar/` | MySPAR patch implementation |
 | [Releases](https://github.com/TabbyEgg/tabby-patches/releases) | Compiled `.mpp` bundles |
 
-The Burger King patches are currently distributed as compiled components of the release bundle. Their full source is not included in this repository.
+The remaining Burger King patches are distributed as compiled components of the release bundle.
 
 ## Credits and disclaimer
 
